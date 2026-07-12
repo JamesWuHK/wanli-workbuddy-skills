@@ -1,0 +1,6 @@
+# 模型权重（约 2.1GB）不入仓库，首次运行由 scripts/check_env.sh 自动下载
+scripts/models/
+# 运行时缓存 / 解析结果
+scripts/.resolved_python
+__pycache__/
+*.pyc

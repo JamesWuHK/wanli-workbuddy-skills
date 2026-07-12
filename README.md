@@ -6,7 +6,7 @@
 
 ```
 wanli-workbuddy-skills/
-├── my-skills/       ← 自主开发的 Skill（3 个）
+├── my-skills/       ← 自主开发的 Skill（4 个）
 └── installed/       ← 从 Marketplace 安装的 Skill（51 个）
 ```
 
@@ -19,6 +19,7 @@ wanli-workbuddy-skills/
 | `event-judge-poster` | 活动评审/嘉宾海报自动化生成，主办方 logo + 人物照片 → 4:3 杂志风海报 |
 | `wechat-ops` | 微信公众号全流程运营：账号管理 → 选题规划 → 写作 → 配图 → 排版 → 发布 |
 | `wuning-wechat-writing` | 「武宁说AI」公众号写作：科普设计 + 三栏目 + 标题 + 转发心理学 + 推课规则 |
+| `offline-meeting-transcriber` | 离线粤英会议转写：VAD → SenseVoice ASR → ECAPA 说话人区分 → 标点 → 词表+ITN 规整，含环境自初始化。模型权重(2.1GB)不入仓，首次运行自动下载 |
 
 ---
 

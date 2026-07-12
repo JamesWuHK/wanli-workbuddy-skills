@@ -1,0 +1,137 @@
+[
+  {
+    "pattern": "(?<![A-Za-z])p\\s*h\\s*h\\s*p(?![A-Za-z])",
+    "repl": "PHP",
+    "desc": "PHP (ph h p)"
+  },
+  {
+    "pattern": "(?<![A-Za-z])p\\s*h\\s*p(?![A-Za-z])",
+    "repl": "PHP",
+    "desc": "PHP (p h p / php)"
+  },
+  {
+    "pattern": "(?<![A-Za-z])b\\s*h\\s*p(?![A-Za-z])",
+    "repl": "PHP",
+    "desc": "PHP (b h p)"
+  },
+  {
+    "pattern": "(?<![A-Za-z])p\\s*h\\s*b(?![A-Za-z])",
+    "repl": "PHP",
+    "desc": "PHP (p h b)"
+  },
+  {
+    "pattern": "(?<![A-Za-z])e\\s*c\\s*(two|2|to)(?![A-Za-z])",
+    "repl": "EC2",
+    "desc": "EC2"
+  },
+  {
+    "pattern": "(?<![A-Za-z])a\\s*p\\s*(i|l|e)(?![A-Za-z])",
+    "repl": "API",
+    "desc": "API"
+  },
+  {
+    "pattern": "(?<![A-Za-z])o\\s*o?\\s*m(?![A-Za-z])",
+    "repl": "OOM",
+    "desc": "OOM (o m / o o m / oom)"
+  },
+  {
+    "pattern": "(?<![A-Za-z])i\\s*p(?![A-Za-z])",
+    "repl": "IP",
+    "desc": "IP"
+  },
+  {
+    "pattern": "(?<![A-Za-z])s\\s*s\\s*h(?![A-Za-z])",
+    "repl": "SSH",
+    "desc": "SSH"
+  },
+  {
+    "pattern": "(?<![A-Za-z])ssh(?![A-Za-z])",
+    "repl": "SSH",
+    "desc": "SSH (小写连写)"
+  },
+  {
+    "pattern": "(?<![A-Za-z])c\\s*p\\s*u(?![A-Za-z])",
+    "repl": "CPU",
+    "desc": "CPU"
+  },
+  {
+    "pattern": "(?<![A-Za-z])m\\s*b(?![A-Za-z])",
+    "repl": "MB",
+    "desc": "MB"
+  },
+  {
+    "pattern": "(?<![A-Za-z])g\\s*b(?![A-Za-z])",
+    "repl": "GB",
+    "desc": "GB"
+  },
+  {
+    "pattern": "(?<![A-Za-z])h\\s*t\\s*o\\s*p(?![A-Za-z])",
+    "repl": "htop",
+    "desc": "htop"
+  },
+  {
+    "pattern": "(?<![A-Za-z])8\\s*top(?![A-Za-z])",
+    "repl": "htop",
+    "desc": "htop (8 top)"
+  },
+  {
+    "pattern": "(?<![A-Za-z])eight\\s*top(?![A-Za-z])",
+    "repl": "htop",
+    "desc": "htop (eight top)"
+  },
+  {
+    "pattern": "(?<![A-Za-z])a\\s*t\\s*o\\s*p(?![A-Za-z])",
+    "repl": "atop",
+    "desc": "atop"
+  },
+  {
+    "pattern": "(?<![A-Za-z])a\\s*talk\\s+a\\s*p\\s*o\\s*p(?![A-Za-z])",
+    "repl": "atop",
+    "desc": "atop (a talk a p o p)"
+  },
+  {
+    "pattern": "(?<![A-Za-z])ad\\s*me(?![A-Za-z])",
+    "repl": "admin",
+    "desc": "admin (ad me)"
+  },
+  {
+    "pattern": "(?<![A-Za-z])a\\s*d\\s*m\\s*e(?![A-Za-z])",
+    "repl": "admin",
+    "desc": "admin (a d m e)"
+  },
+  {
+    "pattern": "(?<![A-Za-z])at\\s*面",
+    "repl": "admin",
+    "desc": "admin (at 面)"
+  },
+  {
+    "pattern": "(?<![A-Za-z])local\\s+hole\\s*s?(?![A-Za-z])",
+    "repl": "localhost",
+    "desc": "localhost (local holes)"
+  },
+  {
+    "pattern": "(?<![A-Za-z])mobile\\s+a\\s*(i|p\\s*i)(?![A-Za-z])",
+    "repl": "mobile API",
+    "desc": "mobile API"
+  },
+  {
+    "pattern": "(?<![A-Za-z])auto\\s+skin\\s+group(?![A-Za-z])",
+    "repl": "auto scaling group",
+    "desc": "ASG (auto skin group)"
+  },
+  {
+    "pattern": "(?<![A-Za-z])auto\\s+group(?![A-Za-z])",
+    "repl": "auto scaling group",
+    "desc": "ASG (auto group)"
+  },
+  {
+    "pattern": "(?<![A-Za-z])trouble\\s*,\\s*shooting(?![A-Za-z])",
+    "repl": "troubleshooting",
+    "desc": "合并 trouble, shooting"
+  },
+  {
+    "pattern": "(?<![A-Za-z])trouble\\s+shooting(?![A-Za-z])",
+    "repl": "troubleshooting",
+    "desc": "合并 trouble shooting"
+  }
+]
